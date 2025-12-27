@@ -1,0 +1,33 @@
+# =========================
+# Build artifacts
+# =========================
+build/
+*.o
+*.out
+*.exe
+
+# =========================
+# Flex / Bison generated files
+# =========================
+lex.yy.c
+parser.tab.c
+parser.tab.h
+parser.output
+*.yy.c
+*.tab.c
+*.tab.h # ========================= Temporary / backup files
+# =========================
+*~
+*.swp
+*.swo
+*.tmp
+
+# =========================
+# IDE / Editor files
+# =========================
+.vscode/
+.idea/
+*.code-workspace
+# =========================
+# OS generated files
+# ==============
