@@ -31,3 +31,10 @@ parser.output
 # =========================
 # OS generated files
 # ==============
+
+.gitignore
+
+.dist
+
+projetCompile.md
+langageDefinition.md

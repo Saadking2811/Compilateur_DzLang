@@ -1,0 +1,37 @@
+-- DzLang lexer test file
+barnamej TestLexer
+{
+    -- Declarations (should fill the symbol table)
+    sahih a, b, jam3;
+    3adadi y;
+    harf c;
+    kelma nom;
+    sa7_ghalat ok;
+
+    -- Arrays
+    sahih[10] arqam;
+    kelma[5] asma2;
+
+    -- Some statements to exercise tokens
+    a = 10;
+    b = 20;
+    jam3 = a + b;
+
+    c = 'Z';
+    nom = "Saad";
+    ok = sa7;
+
+    ila (a >= 10 w ok == sa7) {
+        kteb("ok");
+    } wila {
+        kteb("no");
+    }
+
+    men (a = 0, 10, 1) {
+        kteb(a);
+    }
+
+    mad (a < 3) {
+        a = a + 1;
+    }
+}
