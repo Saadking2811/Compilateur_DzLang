@@ -175,15 +175,15 @@ WS      [ \t\r]+
 ">="                    { advance_col(); return T_GE; }
 "<="                    { advance_col(); return T_LE; }
 
-"\"([^\"\\]|\\.)*\"" { advance_col(); return T_STRING; }
-"'([^'\\]|\\.)'"     { advance_col(); return T_CHAR; }
+\"([^\"\\]|\\.)*\"      { advance_col(); return T_STRING; }
+\'([^'\\]|\\.)*\'       { advance_col(); return T_CHAR; }
 
-"\"([^\"\\\n]|\\.)*\n" {
+\"([^\"\\\n]|\\.)*\n    {
 	lex_error("unterminated string literal");
 	yycolumn = 1;
 }
 
-"'([^'\\\n]|\\.)*\n" {
+\'([^'\\\n]|\\.)*\n     {
 	lex_error("unterminated char literal");
 	yycolumn = 1;
 }

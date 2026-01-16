@@ -1,0 +1,128 @@
+-- =====================================================
+-- Programme de test complet pour DzLang
+-- Test de toutes les fonctionnalités du langage
+-- =====================================================
+
+barnamej TestComplet
+{
+    -- ===== DÉCLARATIONS =====
+    
+    -- Variables simples
+    sahih a, b, resultat;
+    3adadi x, y;
+    harf lettre;
+    kelma message;
+    sa7_ghalat condition;
+    
+    -- Variables avec initialisation
+    sahih compteur = 0;
+    sahih max = 100;
+    
+    -- Tableaux
+    sahih[10] nombres;
+    kelma[5] mots;
+    
+    -- ===== AFFECTATIONS =====
+    
+    a = 10;
+    b = 20;
+    x = 3.14;
+    lettre = 'A';
+    message = "Marhaba!";
+    condition = sa7;
+    
+    -- Expressions arithmétiques
+    resultat = a + b;
+    resultat = a - b;
+    resultat = a * b;
+    resultat = a / b;
+    resultat = a % b;
+    
+    -- Expressions complexes
+    resultat = (a + b) * 2;
+    resultat = a + b * 2 - 3;
+    
+    -- ===== ENTRÉE/SORTIE =====
+    
+    kteb("=== Test E/S ===");
+    kteb(message);
+    kteb(resultat);
+    
+    -- aqra(a);  -- Lecture (commentée pour le test automatique)
+    
+    -- ===== CONDITIONS =====
+    
+    -- Condition simple
+    ila (a > 5) {
+        kteb("a est grand");
+    }
+    
+    -- Condition avec sinon
+    ila (a < b) {
+        kteb("a est plus petit que b");
+    } wila {
+        kteb("a est plus grand ou égal à b");
+    }
+    
+    -- Conditions imbriquées
+    ila (a == 10) {
+        ila (b == 20) {
+            kteb("a=10 et b=20");
+        }
+    }
+    
+    -- Opérateurs de comparaison
+    ila (a == b) { kteb("égal"); }
+    ila (a != b) { kteb("différent"); }
+    ila (a < b) { kteb("inférieur"); }
+    ila (a > b) { kteb("supérieur"); }
+    ila (a <= b) { kteb("inférieur ou égal"); }
+    ila (a >= b) { kteb("supérieur ou égal"); }
+    
+    -- Opérateurs logiques
+    -- w = ET (wa)
+    ila (a > 0 w b > 0) {
+        kteb("Les deux sont positifs");
+    }
+    
+    -- wala = OU
+    ila (a > 100 wala b > 100) {
+        kteb("Au moins un est > 100");
+    }
+    
+    -- machi = NON (négation)
+    ila (machi condition) {
+        kteb("condition est fausse");
+    }
+    
+    -- ===== BOUCLES =====
+    
+    -- Boucle while (mad)
+    compteur = 0;
+    mad (compteur < 5) {
+        kteb(compteur);
+        compteur = compteur + 1;
+    }
+    
+    -- Boucle for (men) - croissante
+    men (a = 1, 5, 1) {
+        kteb(a);
+    }
+    
+    -- Boucle for décroissante
+    men (a = 10, 1, -1) {
+        kteb(a);
+    }
+    
+    -- ===== TABLEAUX =====
+    
+    nombres[0] = 100;
+    nombres[1] = 200;
+    nombres[2] = nombres[0] + nombres[1];
+    
+    kteb(nombres[2]);
+    
+    -- ===== FIN DU PROGRAMME =====
+    
+    kteb("=== Test terminé ===");
+}
